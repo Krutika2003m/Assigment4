@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task2</title>
+    <style>
+        body {
+            margin: 0;
+            font-family:'Times New Roman', Times, serif;
+        }
+
+        .hero {
+            height: 400px;
+            background-image: url("./task2.jpeg");
+            background-size:cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+
+      
+        .hero::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            padding: 10px 22px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 14px;
+            margin: 5px;
+            display: inline-block;
+        }
+
+        .btn-outline {
+            border: 2px white;
+            color: white;
+        }
+
+        .btn-outline:hover {
+            background-color: white;
+            color: black;
+        }
+
+        .btn-fill {
+            background-color: #1abc9c;
+            color: white;
+        }
+
+       
+        
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>With Great Design<br>Comes Great Response</h1>
+            <p>Make a beautiful HubSpot website — just the way you want it.</p>
+
+            <a href="#" class="btn btn-outline">LEARN MORE</a>
+            <a href="#" class="btn btn-fill">GET STARTED</a>
+        </div>
+    </section>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Discover The World</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color:whitesmoke;
+        }
+
+        .hero1 {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px ;
+        }
+
+     
+        .hero1-text {
+            max-width: 50%;
+        }
+
+        .hero1-text h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .hero1-text h1 span {
+            color: #1e6fd9;
+            font-family: cursive;
+        }
+
+        .hero1-text p {
+            color: #555;
+            font-size: 15px;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .buttons {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .btn {
+            padding: 12px 22px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .btn-primary {
+            background-color: #1e6fd9;
+            color: white;
+        }
+
+        .btn-secondary {
+            color: #1e6fd9;
+            font-weight: bold;
+        }
+        
+
+        .hero1-image {
+            background-color: #0d5ea6;
+            border-radius: 20px;
+            padding: 30px;
+        }
+
+        .hero1-image img {
+            width: 260px;
+            border-radius: 15px;
+        }
+
+       
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .stat-box {
+            background-color: #1e6fd9;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 12px;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        .stat-box strong {
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero1">
+
+        
+        <div class="hero-text">
+            <h1><span>Discover The World</h1>
+            <p>
+                Let's embark on a global journey, immersing ourselves in
+                diverse cultures and creating unforgettable memories as
+                we travel the world!
+            </p>
+
+            <div class="buttons">
+                <a href="#" class="btn btn-primary">Explore More</a>
+                <a href="#" class="btn btn-secondary">▶ Watch Demo</a>
+            </div>
+        </div>
+
+      
+        <div class="hero1-image">
+            <img src="./travel.jpg" alt="Traveler">
+        </div>
+
+    </section>
+
+    <!-- Stats -->
+    <div class="stats">
+        <div class="stat-box">
+            <strong>64+</strong><br>Countries
+        </div>
+        <div class="stat-box">
+            <strong>24M+</strong><br>Per Year User
+        </div>
+        <div class="stat-box">
+            <strong>03k+</strong><br>Experiences
+        </div>
+    </div>
+
+</body>
+</html>
